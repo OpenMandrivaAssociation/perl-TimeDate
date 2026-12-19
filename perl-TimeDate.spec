@@ -2,7 +2,7 @@
 
 Summary:	%{modname} module for perl (Data_Type_Utilities/Time)
 Name:		perl-%{modname}
-Version:	2.36
+Version:	2.39
 Release:	1
 License:	GPLv2+ or Artistic
 Group:		Development/Perl
